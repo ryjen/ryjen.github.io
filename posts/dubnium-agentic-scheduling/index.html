@@ -52,7 +52,7 @@ change as the scheduler and agentic control plane evolve.</em></p><p>This is the
 NixOS-based local AI workstation.</p><p>The first post described the machine. The second,
 <a href=/posts/dubnium-agentic-orchestrator/>Building Dubnium: An Agentic Orchestrator</a>,
 described the agentic control plane: the Supervisor Gateway, Supervisor
-Orchestrator, policy, memory, specialists, tools, and run evidence.</p><p>The next problem is time.</p><p>How should agentic work begin when no human is present?</p><p>The tempting answer is to put a model call in cron.</p><p>That is also how a small automation grows into an opaque workflow with ambient
+Orchestrator, policy, memory, specialists, tools, and run evidence.</p><p>The next problem is time. How should agentic work begin when no human is present?</p><p>The tempting answer is to put a model call in cron. That is also how a small automation grows into an opaque workflow with ambient
 credentials, unclear ownership, and no reliable recovery path.</p><p>Dubnium takes a narrower approach:</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>scheduler: declares and triggers when bounded work starts
 </span></span><span class=line><span class=cl>workflow layer: coordinates multi-step work
 </span></span><span class=line><span class=cl>agentic control plane: reasons within policy
@@ -127,7 +127,7 @@ O --> RL
 E --> RL</div><p>The central design rule is:</p><blockquote><p>Scheduled agentic work must enter the same orchestration and governance path
 as interactive agentic work.</p></blockquote><p>The scheduler should not grow its own model client, memory retrieval, prompt
 library, credentials, or semantic retry engine.</p><h2 id=local-task-or-workflow-dispatch>Local task or workflow dispatch?</h2><p>The shared scheduling contract has two execution classes.</p><h3 id=local-task>Local task</h3><p>Use a local task when the work is bounded, host-local, and naturally expressed as
-a systemd-managed oneshot command.</p><p>Examples include health checks, cache cleanup, model-file reconciliation, local
+a systemd-managed oneshot command. Examples include health checks, cache cleanup, model-file reconciliation, local
 index compaction, and snapshot generation.</p><h3 id=workflow-dispatch>Workflow dispatch</h3><p>Use workflow dispatch when the schedule should start another orchestrator or
 executor.</p><p>Examples include:</p><ul><li>starting an n8n workflow</li><li>dispatching a GitHub Actions workflow</li><li>beginning an approval-bearing automation path</li><li>submitting work to the Supervisor Orchestrator</li></ul><p>A target declarative shape looks like this:</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-nix data-lang=nix><span class=line><span class=cl><span class=p>{</span>
 </span></span><span class=line><span class=cl>  <span class=n>id</span> <span class=o>=</span> <span class=s2>&#34;weekly-docs-review&#34;</span><span class=p>;</span>

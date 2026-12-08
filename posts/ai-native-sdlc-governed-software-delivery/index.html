@@ -47,11 +47,12 @@ Read this post to me</button><p class=tts-status data-tts-status aria-live=polit
 name around a change I have been feeling in my own engineering work: once AI can
 produce code, tests, documentation, migrations, and implementation alternatives
 quickly, <strong>implementation is no longer the obvious organizing constraint of the
-software-development lifecycle</strong>.</p><p>That does not make engineering easier. It moves the bottleneck.</p><p>The scarce resource becomes confidence: knowing that a proposed change matches
+software-development lifecycle</strong>.</p><p>That does not make engineering easier. It moves the bottleneck. The scarce
+resource becomes confidence: knowing that a proposed change matches
 intent, respects architecture and policy, is independently verified, and is
 actually authorized to affect the system.</p><p>That is where the book&rsquo;s framing overlaps strongly with the architecture I have
 been building across Anthesis, Dubnium, Invokrum, Keylix, and the
-agent-delivery playbook.</p><p>But there is also an important difference.</p><p>The book is intentionally somewhat absolutist. Saying that traditional software
+agent-delivery playbook.</p><p>But there is also an important difference. The book is intentionally somewhat absolutist. Saying that traditional software
 development has &ldquo;died&rdquo; is useful rhetoric because it forces the scale of the
 change into view. I do not read it literally.</p><p>Traditional SDLC and product-development models are still useful. What changes
 is where they sit.</p><p>At the <strong>macro level</strong>, the overall delivery system becomes AI-native: work is
@@ -127,7 +128,7 @@ distinct principals where practical, with attributable credentials and bounded
 delegation.</p><p>That matters as soon as an agent can do more than edit a scratch buffer.</p><h3 id=capabilities-bound-effects>Capabilities bound effects</h3><p>The most consequential boundary is not model inference. It is mutation.</p><p>Reading a repository and proposing a patch is relatively low-risk. Committing,
 signing, merging, deploying, publishing, deleting, rotating credentials, or
 changing policy are qualitatively different operations.</p><p>Dubnium&rsquo;s orchestration and capability-gateway work therefore tries to keep
-reasoning separate from effect authority.</p><p>The agent can ask.</p><p>The boundary decides whether the effect is allowed.</p><h3 id=verification-must-bind-to-the-exact-candidate>Verification must bind to the exact candidate</h3><p>&ldquo;Tests passed&rdquo; is not useful evidence if the tested artifact is not exactly the
+reasoning separate from effect authority.</p><p>The agent can ask. The boundary decides whether the effect is allowed.</p><h3 id=verification-must-bind-to-the-exact-candidate>Verification must bind to the exact candidate</h3><p>&ldquo;Tests passed&rdquo; is not useful evidence if the tested artifact is not exactly the
 artifact that will be merged or deployed.</p><p>The workflow therefore needs provenance and exact-subject binding:</p><div class=mermaid>flowchart TD
 A[Candidate A]
 A --> T[Tests]
@@ -164,14 +165,14 @@ Z --> M[Mutate]
 M --> O[Observe]
 O --> L[Governed learning promotion]
 L --> S</div><p>Humans do not need to manually perform every step. In fact, the point is to
-automate more of them.</p><p>But automation should remove mechanical work without erasing the distinctions
+automate more of them. But automation should remove mechanical work without erasing the distinctions
 that make the result trustworthy.</p><h2 id=a-small-ai-role-taxonomy>A small AI-role taxonomy</h2><p>&ldquo;AI&rdquo; is now broad enough that it often hides more than it explains. I find it
 useful to separate a few kinds of work:</p><table><thead><tr><th>Term</th><th>Primary focus</th></tr></thead><tbody><tr><td><strong>AI Research</strong></td><td>New models, algorithms, architectures, and learning methods</td></tr><tr><td><strong>ML / Data Science</strong></td><td>Statistical modeling, experiments, inference, and evaluation</td></tr><tr><td><strong>AI Engineering</strong></td><td>Production AI systems, inference, agents, evals, reliability, and observability</td></tr><tr><td><strong>Applied AI</strong></td><td>Applying AI to concrete product, workflow, or domain problems</td></tr><tr><td><strong>AI Platform / Governance</strong></td><td>Identity, capabilities, policy, provenance, audit, orchestration, and organizational controls</td></tr><tr><td><strong>Business AI</strong></td><td>Commercial and operational applications such as sales, support, product operations, and decision support</td></tr></tbody></table><p>These overlap. They are not credentials or status levels; they are useful labels
 for the primary problem being solved.</p><p>My own work currently sits mostly at the intersection of <strong>Applied AI, AI
 Engineering, and AI Platform / Governance</strong>, with software architecture and
 security cutting across all three.</p><p>That distinction matters because simply <em>using</em> an AI system is not the same as
 engineering one, just as using a database does not make every application role
-database engineering.</p><h2 id=another-abstraction-layer>Another abstraction layer</h2><p>There is another way I think about this transition.</p><p>Software development has repeatedly moved upward through layers of abstraction:</p><div class=mermaid>flowchart LR
+database engineering.</p><h2 id=another-abstraction-layer>Another abstraction layer</h2><p>There is another way I think about this transition. Software development has repeatedly moved upward through layers of abstraction:</p><div class=mermaid>flowchart LR
 A[Assembly / machine-level instructions] --> B[Programming languages]
 B --> C[Compiler + runtime]
 C --> D[AI intent / prompts]
@@ -179,7 +180,7 @@ D --> E[Governance + verification]</div><p>Assembly did not disappear when highe
 lower-level implementation detail most programmers rarely manipulate directly.</p><p>Likewise, programming languages and compilers do not disappear in an AI-native
 workflow. They become another execution layer beneath a higher-level interface
 based increasingly on intent, constraints, prompts, context, and delegated
-tasks.</p><p>But there is an important difference.</p><p>A compiler is expected to be deterministic with respect to its input and
+tasks.</p><p>But there is an important difference. A compiler is expected to be deterministic with respect to its input and
 language semantics. An AI system is probabilistic, context-sensitive, and often
 capable of invoking tools or causing side effects.</p><p>So the next abstraction layer cannot be just:</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>natural language -&gt; code
 </span></span></code></pre></div><p>It needs to be closer to:</p><div class=mermaid>flowchart LR

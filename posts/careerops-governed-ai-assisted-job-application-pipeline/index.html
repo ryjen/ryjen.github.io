@@ -50,7 +50,7 @@ changing what is true.</p><p>I learned that from a number I supplied myself.</p>
 of platform upgrades, React state-management changes, and threading-model
 improvements.</p><p>The improvement was real and operationally obvious. The flow was visibly more
 responsive, and reduced contention and latency allowed the operating system&rsquo;s
-password-manager popovers to work reliably again.</p><p>But 20% was not a benchmark result.</p><p>It was a guesstimate: a rough professional tax assigned to an obvious amount of
+password-manager popovers to work reliably again.</p><p>But 20% was not a benchmark result. It was a guesstimate: a rough professional tax assigned to an obvious amount of
 inefficiency rather than a measured before-and-after result.</p><p>The AI did not invent the number. I did.</p><p>The failure was that it accepted the number without asking what kind of evidence
 supported it. Subsequent resume transformations repeated the percentage, and
 each repetition made it look a little more like a measured performance result.</p><p>The actual evidence looked more like this:</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>observed outcome:
@@ -64,7 +64,8 @@ each repetition made it look a little more like a measured performance result.</
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>unsupported precision:
 </span></span><span class=line><span class=cl>  20% faster
-</span></span></code></pre></div><p>That changed how I think about AI-assisted professional writing.</p><p>The important distinction is not simply <strong>human-written versus AI-written</strong>.
+</span></span></code></pre></div><p>That changed how I think about AI-assisted professional writing. The important
+distinction is not simply <strong>human-written versus AI-written</strong>.
 It is <strong>supported versus unsupported</strong>.</p><p>AI can hallucinate. Humans can estimate badly. A transformation pipeline can
 also take a weak human claim and make it look increasingly authoritative without
 inventing anything new.</p><p>The better rule is:</p><blockquote><p>claims should carry an evidence class, regardless of who supplied them</p></blockquote><p>A useful minimum taxonomy is:</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>measured   = supported by a repeatable baseline and result
@@ -150,7 +151,7 @@ cost, and any other current constraints.</p><p>The output is a queue for human j
 </span></span><span class=line><span class=cl>OVERLAY = role-family emphasis + vocabulary + ordering
 </span></span><span class=line><span class=cl>CUSTOM = application-specific artifact
 </span></span></code></pre></div><p>But the practical workflow is no longer best described as one AI pass that
-writes an overlay.</p><p>Tailoring is a sequence of higher-quality prompts with different responsibilities.</p><h3 id=1-curate-the-evidence>1. Curate the evidence</h3><p>The first stage selects the subset of canonical career data that is genuinely
+writes an overlay. Tailoring is a sequence of higher-quality prompts with different responsibilities.</p><h3 id=1-curate-the-evidence>1. Curate the evidence</h3><p>The first stage selects the subset of canonical career data that is genuinely
 relevant to the role.</p><p>Its job is mostly subtractive:</p><ul><li>remove weakly related material;</li><li>preserve concrete technical evidence;</li><li>identify unsupported or ambiguous claims;</li><li>retain the strongest examples for the target role;</li><li>keep evidence classes such as measured, estimated, observed, and inferred
 visible where they matter.</li></ul><p>This stage should not optimize prose yet.</p><h3 id=2-tailor-the-content>2. Tailor the content</h3><p>The next stage maps the curated evidence onto the job.</p><p>It can change emphasis, ordering, terminology, and the amount of detail given to
 different projects. It can make an application-security version read
