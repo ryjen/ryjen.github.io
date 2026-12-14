@@ -1,0 +1,210 @@
+<!doctype html><html lang=en-us data-phyllotaxis-profile=editorial><head><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=color-scheme content="light dark"><title>From AI-Native SDLC to Governed Software Delivery | Robert Ryan Jennings</title><link rel=canonical href=https://ryanjennin.gs/posts/ai-native-sdlc-governed-software-delivery/><meta name=google-site-verification content="Crk6W-ckoApRrOZrv23ngLwPPTbzjzfZ4AQPElgS0pw"><meta name=description content="The AI-native SDLC gets the bottleneck shift right. My own architecture pushes the idea further: generated artifacts are cheap, but trusted acceptance and …"><meta name=robots content="noindex, follow"><meta property="og:title" content="From AI-Native SDLC to Governed Software Delivery"><meta property="og:description" content="The AI-native SDLC gets the bottleneck shift right. My own architecture pushes the idea further: generated artifacts are cheap, but trusted acceptance and …"><meta property="og:type" content="article"><meta property="og:url" content="https://ryanjennin.gs/posts/ai-native-sdlc-governed-software-delivery/"><meta property="og:site_name" content="Robert Ryan Jennings"><meta property="og:locale" content="en_US"><meta property="og:image" content="https://ryanjennin.gs/image/blog/ai-native-sdlc-governed-software-delivery.webp"><meta property="article:published_time" content="2026-10-01T00:00:00Z"><meta property="article:modified_time" content="2026-10-01T00:00:00Z"><meta property="article:tag" content="ai"><meta property="article:tag" content="agents"><meta property="article:tag" content="software-engineering"><meta property="article:tag" content="sdlc"><meta property="article:tag" content="governance"><meta property="article:tag" content="security"><meta name=twitter:card content="summary_large_image"><meta name=twitter:title content="From AI-Native SDLC to Governed Software Delivery"><meta name=twitter:description content="The AI-native SDLC gets the bottleneck shift right. My own architecture pushes the idea further: generated artifacts are cheap, but trusted acceptance and …"><meta name=twitter:image content="https://ryanjennin.gs/image/blog/ai-native-sdlc-governed-software-delivery.webp"><script type=application/ld+json>{"@context":"https://schema.org","@graph":[{"@id":"https://ryanjennin.gs/posts/ai-native-sdlc-governed-software-delivery/#webpage","@type":"WebPage","about":{"@id":"https://ryanjennin.gs/posts/ai-native-sdlc-governed-software-delivery/#article"},"description":"The AI-native SDLC gets the bottleneck shift right. My own architecture pushes the idea further: generated artifacts are cheap, but trusted acceptance and authorized effects must remain explicit.","isPartOf":{"@id":"https://ryanjennin.gs/#website"},"name":"From AI-Native SDLC to Governed Software Delivery","url":"https://ryanjennin.gs/posts/ai-native-sdlc-governed-software-delivery/"},{"@id":"https://ryanjennin.gs/posts/ai-native-sdlc-governed-software-delivery/#article","@type":"BlogPosting","author":{"@id":"https://ryanjennin.gs/#person"},"dateModified":"2026-10-01T00:00:00Z","datePublished":"2026-10-01T00:00:00Z","description":"The AI-native SDLC gets the bottleneck shift right. My own architecture pushes the idea further: generated artifacts are cheap, but trusted acceptance and authorized effects must remain explicit.","headline":"From AI-Native SDLC to Governed Software Delivery","image":"https://ryanjennin.gs/image/blog/ai-native-sdlc-governed-software-delivery.webp","inLanguage":"en-us","isPartOf":{"@id":"https://ryanjennin.gs/#website"},"keywords":"ai, agents, software-engineering, sdlc, governance, security","mainEntityOfPage":{"@id":"https://ryanjennin.gs/posts/ai-native-sdlc-governed-software-delivery/#webpage"},"publisher":{"@id":"https://ryanjennin.gs/#person"},"url":"https://ryanjennin.gs/posts/ai-native-sdlc-governed-software-delivery/"},{"@id":"https://ryanjennin.gs/#person","@type":"Person","description":"Web logs of a software development engineer, musician, artist and hockey player.","image":"https://gravatar.com/avatar/7cb4299e74a72928a9f05e8e910f07d5","name":"Robert Ryan Jennings","sameAs":["https://github.com/ryjen","https://linkedin.com/in/ryjen","https://soundcloud.com/entrobert/sets/favs","https://www.goodreads.com/ryjen"],"url":"https://ryanjennin.gs/about/"}]}</script><script>(()=>{try{const e=localStorage.getItem("theme");(e==="light"||e==="dark")&&(document.documentElement.dataset.phyllotaxisScheme=e)}catch{}})()</script><link href=../../css/app.min.93610a15fa9ab1df9c65170642937270c33c27b86fbae50974878dd85c013e0753c6122b54cc456c441ef8e3ba14791d7c3f245b55dd4638d579e0694e245606.css rel=stylesheet type=text/css integrity="sha512-k2EKFfqasd+cZRcGQpNycMM8J7hvuuUJdIeN2FwBPgdTxhIrVMxFbEQe+OO6FHkdfD8kW1XdRjjVeeBpTiRWBg==" crossorigin=anonymous><link rel=stylesheet href=../../css/phyllotaxis.bundle.min.65532c597292cfa41cdf41c707d6191e0cb93342cb60cd69df3025dc87b4acbb3e101e561341a28cb7bf64ecf598a9df1b0d78c8b88ea9d89e4de7e7635a9778.css integrity="sha512-ZVMsWXKSz6Qc30HHB9YZHgy5M0LLYM1p3zAl3Ie0rLs+EB5WE0GijLe/ZOz1mKnfGw14yLiOqdieTefnY1qXeA==" crossorigin=anonymous></head><body><a class=skip-link href=#main>Skip to main content</a><header id=header class=shoulders><nav class=navbar aria-label="main navigation"><div class=navbar-brand><a class="navbar-item brand" href=../../><span class=navbar-brand-title>robert ryan jennings</span>
+</a><button type=button class="navbar-item themer mobile-theme-toggle" aria-label="Dark theme" aria-pressed=false hidden>
+<svg class="theme-icon" viewBox="0 0 512 512" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 64c53 0 96 43 96 96s-43 96-96 96-96 43-96 96 43 96 96 96C150 448 64 362 64 256S150 64 256 64zm0 448A256 256 0 10256 0a256 256 0 100 512zm32-352a32 32 0 10-64 0 32 32 0 1064 0zM224 352a32 32 0 1164 0 32 32 0 11-64 0z"/></svg>
+</button>
+<button type=button class=navbar-burger aria-expanded=false aria-controls=nav data-target=nav>Menu</button></div><div id=nav class=navbar-menu><div class=navbar-end><div class="navbar-item has-dropdown"><span class="navbar-item navbar-fallback-label">blog</span>
+<button type=button class="navbar-link is-arrowless mr-3 navbar-dropdown-toggle" aria-expanded=false aria-controls=nav-dropdown-blog>
+<span class="icon is-small mr-2" aria-hidden=true><svg xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="../../fonts/solid.svg#rss"/></svg>
+</span><span class=navbar-label>blog</span>
+<span aria-hidden=true class=navbar-disclosure-arrow>▾</span></button><div id=nav-dropdown-blog class=navbar-dropdown><a class="navbar-item mr-3" href=../../posts/><span class="icon is-small mr-2" aria-hidden=true><svg xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="../../fonts/solid.svg#rss"/></svg>
+</span><span class=navbar-label>all posts</span>
+</a><a class="navbar-item mr-3" href=../../musings/><span class="icon is-small mr-2" aria-hidden=true><svg xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="../../fonts/solid.svg#comment-dots"/></svg>
+</span><span class=navbar-label>musings</span></a></div></div><a class="navbar-item mr-3" href=../../engineering/><span class="icon is-small mr-2" aria-hidden=true><svg xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="../../fonts/solid.svg#code"/></svg>
+</span><span class=navbar-label>engineering</span></a><div class="navbar-item has-dropdown"><span class="navbar-item navbar-fallback-label">art</span>
+<button type=button class="navbar-link is-arrowless mr-3 navbar-dropdown-toggle" aria-expanded=false aria-controls=nav-dropdown-art>
+<span class="icon is-small mr-2" aria-hidden=true><svg xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="../../fonts/solid.svg#icons"/></svg>
+</span><span class=navbar-label>art</span>
+<span aria-hidden=true class=navbar-disclosure-arrow>▾</span></button><div id=nav-dropdown-art class=navbar-dropdown><a class="navbar-item mr-3" href=../../art/music/><span class="icon is-small mr-2" aria-hidden=true><svg xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="../../fonts/solid.svg#music"/></svg>
+</span><span class=navbar-label>music</span>
+</a><a class="navbar-item mr-3" href=../../art/doodles/><span class="icon is-small mr-2" aria-hidden=true><svg xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="../../fonts/solid.svg#image"/></svg>
+</span><span class=navbar-label>drawings</span>
+</a><a class="navbar-item mr-3" href=../../art/writing/><span class="icon is-small mr-2" aria-hidden=true><svg xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="../../fonts/solid.svg#pen-nib"/></svg>
+</span><span class=navbar-label>writing</span></a></div></div><div class="navbar-item has-dropdown"><span class="navbar-item navbar-fallback-label">things</span>
+<button type=button class="navbar-link is-arrowless mr-3 navbar-dropdown-toggle" aria-expanded=false aria-controls=nav-dropdown-things>
+<span class="icon is-small mr-2" aria-hidden=true><svg xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="../../fonts/solid.svg#object-ungroup"/></svg>
+</span><span class=navbar-label>things</span>
+<span aria-hidden=true class=navbar-disclosure-arrow>▾</span></button><div id=nav-dropdown-things class=navbar-dropdown><a class="navbar-item mr-3" href=../../things/books/><span class="icon is-small mr-2" aria-hidden=true><svg xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="../../fonts/solid.svg#book"/></svg>
+</span><span class=navbar-label>books</span>
+</a><a class="navbar-item mr-3" href=../../things/tech/><span class="icon is-small mr-2" aria-hidden=true><svg xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="../../fonts/solid.svg#robot"/></svg>
+</span><span class=navbar-label>tech</span></a></div></div><a class="navbar-item mr-3" href=../../about/><span class="icon is-small mr-2" aria-hidden=true><svg xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="../../fonts/solid.svg#circle-info"/></svg>
+</span><span class=navbar-label>about</span>
+</a><button type=button class="navbar-item themer desktop-theme-toggle" aria-label="Dark theme" aria-pressed=false hidden>
+<svg class="theme-icon" viewBox="0 0 512 512" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M256 64c53 0 96 43 96 96s-43 96-96 96-96 43-96 96 43 96 96 96C150 448 64 362 64 256S150 64 256 64zm0 448A256 256 0 10256 0a256 256 0 100 512zm32-352a32 32 0 10-64 0 32 32 0 1064 0zM224 352a32 32 0 1164 0 32 32 0 11-64 0z"/></svg></button></div></div></nav></header><main id=main class=abdomen tabindex=-1><div class=container><header class="article-header article-prose-header mb-5"><h1 class=title>From AI-Native SDLC to Governed Software Delivery</h1><p class="article-meta is-size-7"><span>By Robert Ryan Jennings</span>
+<span>Published Oct 1, 2026 12:00AM</span>
+<span>10 min read</span></p><div class=tags><a class="tag is-rounded taxonomy-category" href=../../categories/software-engineering>software engineering</a>
+<a class="tag is-rounded taxonomy-category" href=../../categories/artificial-intelligence>artificial intelligence</a>
+<a class="tag is-rounded taxonomy-category" href=../../categories/security>security</a></div><div class=tags><a class="tag is-rounded taxonomy-tag" href=../../tags/ai>ai</a>
+<a class="tag is-rounded taxonomy-tag" href=../../tags/agents>agents</a>
+<a class="tag is-rounded taxonomy-tag" href=../../tags/software-engineering>software-engineering</a>
+<a class="tag is-rounded taxonomy-tag" href=../../tags/sdlc>sdlc</a>
+<a class="tag is-rounded taxonomy-tag" href=../../tags/governance>governance</a>
+<a class="tag is-rounded taxonomy-tag" href=../../tags/security>security</a></div></header><figure class="article-image mb-5"><picture><source type=image/webp srcset="/image/blog/ai-native-sdlc-governed-software-delivery_hu_3c798f83bfb4f249.webp 480w, /image/blog/ai-native-sdlc-governed-software-delivery_hu_78684ffb0920fc34.webp 960w, /image/blog/ai-native-sdlc-governed-software-delivery_hu_d553142007ba9b2d.webp 1440w, /image/blog/ai-native-sdlc-governed-software-delivery_hu_dd476aac4744fd4e.webp 1672w" sizes="(min-width: 900px) 860px, 100vw"><img src=/image/blog/ai-native-sdlc-governed-software-delivery_hu_13562b4bfb7a240e.webp srcset="/image/blog/ai-native-sdlc-governed-software-delivery_hu_4bf2d3f2268c24a1.webp 480w, /image/blog/ai-native-sdlc-governed-software-delivery_hu_6e3f91f285600702.webp 960w, /image/blog/ai-native-sdlc-governed-software-delivery_hu_1bb64689237ded78.webp 1440w, /image/blog/ai-native-sdlc-governed-software-delivery_hu_13562b4bfb7a240e.webp 1672w" sizes="(min-width: 900px) 860px, 100vw" alt="From AI-Native SDLC to Governed Software Delivery" width=1672 height=941 fetchpriority=high loading=eager decoding=async class=article-image-img></picture></figure><div class=tts-controls data-tts-controls hidden><button type=button class="button is-small" data-tts-toggle data-tts-target=post-content>
+Read this post to me</button><p class=tts-status data-tts-status aria-live=polite></p></div><div class="content article-content article-prose" id=post-content data-tts-content><p>Andre Kaminski&rsquo;s <a href="https://www.amazon.com/s?k=The+AI-Native+Software+Development+Lifecycle+Andre+Kaminski"><em>The AI-Native Software Development Lifecycle</em></a> puts a useful
+name around a change I have been feeling in my own engineering work: once AI can
+produce code, tests, documentation, migrations, and implementation alternatives
+quickly, <strong>implementation is no longer the obvious organizing constraint of the
+software-development lifecycle</strong>.</p><p>That does not make engineering easier. It moves the bottleneck. The scarce
+resource becomes confidence: knowing that a proposed change matches
+intent, respects architecture and policy, is independently verified, and is
+actually authorized to affect the system.</p><p>That is where the book&rsquo;s framing overlaps strongly with the architecture I have
+been building across Anthesis, Dubnium, Invokrum, Keylix, and the
+agent-delivery playbook.</p><p>But there is also an important difference. The book is intentionally somewhat absolutist. Saying that traditional software
+development has &ldquo;died&rdquo; is useful rhetoric because it forces the scale of the
+change into view. I do not read it literally.</p><p>Traditional SDLC and product-development models are still useful. What changes
+is where they sit.</p><p>At the <strong>macro level</strong>, the overall delivery system becomes AI-native: work is
+decomposed, routed to specialists, executed in bounded loops, verified, governed,
+and assembled into a larger outcome.</p><p>At the <strong>micro level</strong>, an individual specialist may still use a very traditional
+lifecycle inside its prompt or execution loop:</p><div class=mermaid>flowchart TD
+Macro[AI-native macro lifecycle]
+Macro --> S1[Software specialist]
+Macro --> S2[Investigation specialist]
+Macro --> S3[Product specialist]
+Macro --> S4[Security specialist]
+S1 --> L1[Requirements -> Design -> Implement -> Test]
+S2 --> L2[Discover -> Hypothesize -> Experiment -> Evaluate]
+S3 --> L3[Problem -> Options -> Prototype -> Validate]
+S4 --> L4[Threat model -> Control -> Verify -> Report]
+L1 --> Integrate[Governed integration + acceptance]
+L2 --> Integrate
+L3 --> Integrate
+L4 --> Integrate</div><p>Those patterns did not become wrong. They became composable subroutines.</p><p>The distinction I find most useful is therefore:</p><blockquote><p><strong>AI-native macro, traditional micro.</strong></p></blockquote><p>A mature agentic system can preserve decades of useful engineering and product
+practice inside specialist loops without requiring the entire organization to be
+structured around the assumption that humans manually execute every lifecycle
+stage.</p><p>The <a href=https://theainativeproject.org/ai-software-development-lifecycle/>AI-native SDLC</a> is primarily a <strong>lifecycle and organizational model</strong>. My
+work increasingly treats AI-native development as an <strong>authority and evidence
+problem</strong> as well.</p><h2 id=where-i-agree>Where I agree</h2><p>The traditional delivery model is implicitly organized around expensive human
+implementation:</p><div class=mermaid>flowchart LR
+R[Requirements] --> D[Design]
+D --> H[Human implementation]
+H --> V[Review]
+V --> T[Test]
+T --> P[Deploy]</div><p>When implementation becomes cheap, the surrounding work becomes relatively more
+important:</p><div class=mermaid>flowchart LR
+I[Intent] --> C[Constraints + architecture]
+C --> G[Machine-assisted implementation]
+G --> V[Independent verification]
+V --> A[Acceptance]
+A --> O[Deployment + observation]</div><p>This matches how I already try to work with coding agents:</p><ol><li>define the problem, constraints, and expected evidence;</li><li>let a model propose or implement a bounded change;</li><li>inspect the diff rather than trusting the explanation;</li><li>run tests, static analysis, builds, and security checks;</li><li>feed failures back into another bounded iteration;</li><li>accept the change only when the evidence supports it.</li></ol><p>The useful mental model is:</p><blockquote><p><strong>Generation is cheap. Trustworthy acceptance is expensive.</strong></p></blockquote><p>That is a much better optimization target than &ldquo;how many lines of code can an
+agent write?&rdquo;</p><p>Kiro&rsquo;s <a href=https://kiro.dev/topics/frontier-engineering/><em>Frontier Engineering</em></a>
+principles independently land on several of the same operational conclusions:
+engineers increasingly architect intent rather than type implementation, codebases
+need to be legible to agents, feedback should be executable and fast, and trust
+should be placed in enforced boundaries rather than in the agent itself. Its
+strongest contribution for me is not the productivity rhetoric but the systems
+framing around constrained autonomy and continuously improving the surrounding
+agent harness.</p><p>I treat that as practitioner evidence of an emerging engineering pattern, not as
+empirical validation. Kiro does not publish enough methodology on those pages to
+support its stronger quantitative productivity claims, so I would not use them as
+evidence for the magnitude of the shift.</p><p>It also explains why traditional lifecycle discipline still matters inside the
+system. If one specialist is implementing a bounded component, the familiar
+sequence of requirements, design, implementation, tests, and review can still be
+exactly the right local control loop. The difference is that the outer system can
+instantiate, compose, repeat, or replace that loop dynamically rather than making
+it the shape of the entire delivery organization.</p><h2 id=where-my-architecture-goes-further>Where my architecture goes further</h2><p>A lifecycle model can say that an agent should implement a task and that quality
+gates should verify it. A production control architecture also has to answer
+questions such as:</p><ul><li>Which agent is this?</li><li>On whose behalf is it acting?</li><li>Which repository, branch, tool, or environment may it touch?</li><li>Which exact operation was authorized?</li><li>Is the evidence about the same candidate that will be merged or deployed?</li><li>Has anything policy-relevant changed since approval?</li><li>Can a verifier accidentally grant authority?</li><li>Can an agent promote its own output into trusted memory or policy?</li><li>What happens when a repair loop keeps failing?</li></ul><p>Those questions are the difference between <strong>AI-assisted workflow</strong> and
+<strong>governed actuation</strong>.</p><p>The architecture I am converging on looks closer to this:</p><div class=mermaid>flowchart TD
+H[Human intent] --> B[Bounded task / specification]
+B --> S[Agent or specialist]
+S --> C[Proposed change]
+S --> CL[Claims]
+C --> V[Independent verification]
+CL --> V
+V --> E[Attributable evidence]
+E --> P[Policy evaluation]
+P -->|reject / escalate| X[Stop or obtain more input]
+P -->|approve exact effect| G[Capability boundary]
+G --> M[Commit / merge / deploy / publish / mutate]
+M --> O[Observation + audit]</div><p>The key distinction is that several things which are often collapsed into
+&ldquo;agent autonomy&rdquo; remain separate.</p><h3 id=evidence-is-not-authority>Evidence is not authority</h3><p>A passing test, a successful security check, or a model saying &ldquo;this looks
+correct&rdquo; is evidence.</p><p>It is not permission.</p><p>Anthesis is intended to interpret evidence through policy and approval rules.
+The verifier does not get to promote its own result into authorization.</p><h3 id=identity-is-not-inherited-implicitly>Identity is not inherited implicitly</h3><p>An agent should not simply inherit the full authority of the human who launched
+it.</p><p>Keylix and related identity work treat agents and execution components as
+distinct principals where practical, with attributable credentials and bounded
+delegation.</p><p>That matters as soon as an agent can do more than edit a scratch buffer.</p><h3 id=capabilities-bound-effects>Capabilities bound effects</h3><p>The most consequential boundary is not model inference. It is mutation.</p><p>Reading a repository and proposing a patch is relatively low-risk. Committing,
+signing, merging, deploying, publishing, deleting, rotating credentials, or
+changing policy are qualitatively different operations.</p><p>Dubnium&rsquo;s orchestration and capability-gateway work therefore tries to keep
+reasoning separate from effect authority.</p><p>The agent can ask. The boundary decides whether the effect is allowed.</p><h3 id=verification-must-bind-to-the-exact-candidate>Verification must bind to the exact candidate</h3><p>&ldquo;Tests passed&rdquo; is not useful evidence if the tested artifact is not exactly the
+artifact that will be merged or deployed.</p><p>The workflow therefore needs provenance and exact-subject binding:</p><div class=mermaid>flowchart TD
+A[Candidate A]
+A --> T[Tests]
+A --> S[Security checks]
+A --> R[Review]
+T --> E[Evidence for A]
+S --> E
+R --> E
+E --> Z[Authorization for A]
+Z --> F[Effect on A]</div><p>If the candidate changes, relevant evidence and authorization may need to be
+re-established.</p><h3 id=learning-is-also-a-governed-effect>Learning is also a governed effect</h3><p>Agent memory is another place where authority can quietly leak.</p><p>A failed agent run should not be able to write &ldquo;the correct way to do this&rdquo; into
+trusted project knowledge merely because it reached a conclusion.</p><p>I increasingly treat learning as a promotion pipeline:</p><div class=mermaid>flowchart LR
+O[Observation] --> C[Candidate lesson]
+C --> R[Review / verification]
+R --> G[Governed promotion]
+G --> K[Trusted persistent knowledge]</div><p>This is the same separation-of-duties principle applied to memory.</p><h2 id=how-the-projects-divide-the-problem>How the projects divide the problem</h2><p>The pieces are intentionally separate rather than becoming one giant
+&ldquo;AI platform&rdquo;:</p><ul><li><strong>agent-delivery-playbook</strong> defines the vendor-neutral workflow, trust model,
+evidence expectations, risk tiers, and enforcement mapping.</li><li><strong>Dubnium</strong> owns local orchestration, model/runtime boundaries, specialists,
+scheduling, and bounded execution paths.</li><li><strong>Anthesis</strong> focuses on policy, approvals, evidence interpretation,
+provenance, and governed decisions.</li><li><strong>Invokrum</strong> provides portable invocation and execution-evidence contracts.</li><li><strong>Keylix</strong> handles identity and security properties such as sender binding.</li><li>Capability gateways sit at the boundary where a proposal becomes a mutable
+operation.</li></ul><p>That split is deliberate. Orchestration should not silently become policy.
+Verification should not become authorization. A portable evidence schema should
+not become the executor. A model should not become the security boundary.</p><h2 id=the-resulting-workflow>The resulting workflow</h2><p>The practical workflow is therefore slightly stricter than the generic
+AI-native SDLC:</p><div class=mermaid>flowchart LR
+S[Specify] --> C[Constrain]
+C --> G[Generate]
+G --> I[Inspect]
+I --> V[Verify]
+V --> E[Collect evidence]
+E --> P[Evaluate policy]
+P --> A[Approve where required]
+A --> Z[Authorize exact capability]
+Z --> M[Mutate]
+M --> O[Observe]
+O --> L[Governed learning promotion]
+L --> S</div><p>Humans do not need to manually perform every step. In fact, the point is to
+automate more of them. But automation should remove mechanical work without erasing the distinctions
+that make the result trustworthy.</p><h2 id=a-small-ai-role-taxonomy>A small AI-role taxonomy</h2><p>&ldquo;AI&rdquo; is now broad enough that it often hides more than it explains. I find it
+useful to separate a few kinds of work:</p><table><thead><tr><th>Term</th><th>Primary focus</th></tr></thead><tbody><tr><td><strong>AI Research</strong></td><td>New models, algorithms, architectures, and learning methods</td></tr><tr><td><strong>ML / Data Science</strong></td><td>Statistical modeling, experiments, inference, and evaluation</td></tr><tr><td><strong>AI Engineering</strong></td><td>Production AI systems, inference, agents, evals, reliability, and observability</td></tr><tr><td><strong>Applied AI</strong></td><td>Applying AI to concrete product, workflow, or domain problems</td></tr><tr><td><strong>AI Platform / Governance</strong></td><td>Identity, capabilities, policy, provenance, audit, orchestration, and organizational controls</td></tr><tr><td><strong>Business AI</strong></td><td>Commercial and operational applications such as sales, support, product operations, and decision support</td></tr></tbody></table><p>These overlap. They are not credentials or status levels; they are useful labels
+for the primary problem being solved.</p><p>My own work currently sits mostly at the intersection of <strong>Applied AI, AI
+Engineering, and AI Platform / Governance</strong>, with software architecture and
+security cutting across all three.</p><p>That distinction matters because simply <em>using</em> an AI system is not the same as
+engineering one, just as using a database does not make every application role
+database engineering.</p><h2 id=another-abstraction-layer>Another abstraction layer</h2><p>There is another way I think about this transition. Software development has repeatedly moved upward through layers of abstraction:</p><div class=mermaid>flowchart LR
+A[Assembly / machine-level instructions] --> B[Programming languages]
+B --> C[Compiler + runtime]
+C --> D[AI intent / prompts]
+D --> E[Governance + verification]</div><p>Assembly did not disappear when higher-level languages arrived. It became a
+lower-level implementation detail most programmers rarely manipulate directly.</p><p>Likewise, programming languages and compilers do not disappear in an AI-native
+workflow. They become another execution layer beneath a higher-level interface
+based increasingly on intent, constraints, prompts, context, and delegated
+tasks.</p><p>But there is an important difference. A compiler is expected to be deterministic with respect to its input and
+language semantics. An AI system is probabilistic, context-sensitive, and often
+capable of invoking tools or causing side effects.</p><p>So the next abstraction layer cannot be just:</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>natural language -&gt; code
+</span></span></code></pre></div><p>It needs to be closer to:</p><div class=mermaid>flowchart LR
+I[Intent / prompt] --> A[AI / agent]
+A --> C[Candidate artifact or action]
+C --> V[Verification]
+V --> P[Policy + governance]
+P --> E[Authorized effect]</div><p>That is why governance is not an optional wrapper around AI-assisted
+development. It plays part of the role that type systems, compilers, runtimes,
+test systems, and operating-system boundaries have played at earlier abstraction
+layers: constraining what a more expressive interface is allowed to turn into.</p><p>The analogy is not exact, but it captures the direction:</p><blockquote><p><strong>assembly -> programming language/compiler -> AI/prompts/governance</strong></p></blockquote><p>Each layer raises the level at which humans express intent. Each lower layer
+still matters. And each increase in expressive power needs a corresponding
+control system beneath it.</p><h2 id=the-deeper-shift>The deeper shift</h2><p>The interesting consequence of AI-native development is not that programmers
+type less code.</p><p>It is that <strong>software engineering becomes increasingly concerned with the
+control system around code generation</strong>.</p><p>The engineering questions move from:</p><blockquote><p>Can we produce this implementation?</p></blockquote><p>toward:</p><blockquote><p>Can we establish, cheaply and repeatedly, that this is the implementation we
+intended, that it satisfies the required properties, and that the actor
+applying it has exactly the authority needed to do so?</p></blockquote><p>That is the part of the AI-native transition I find most interesting.</p><p>The code generator may eventually become almost interchangeable.</p><p>The architecture that decides what to trust, what to permit, and what evidence
+is sufficient will not.</p></div></div></main><footer id=footer class=legs><div class=footer-inner><nav aria-label="Footer quick links" class=footer-links-row><a class=footer-link href=../../archive/>Archive</a>
+<a class=footer-link href=../../posts/index.xml>RSS</a>
+<a class=footer-link href=mailto://robert@ryanjennin.gs>Email</a><a class=footer-link href=https://micrantha.com>Biz</a><a class=footer-link href=https://github.com/ryjen>Github</a><a class=footer-link href=https://linkedin.com/in/ryjen>Linkedin</a></nav><div class=footer-actions><div class=scheme-control hidden><label for=color-scheme>Color scheme</label>
+<select id=color-scheme><option value=system>System</option><option value=light>Light</option><option value=dark>Dark</option></select></div><a class=footer-link href=mailto:robert@ryanjennin.gs>Report a Site Issue</a></div><p class=copyright>© all rights reserved, ryan jennings</p></div><details class=site-theme-switcher><summary>Site theme: Phyllotaxis</summary><nav aria-label="Site theme"><a href=../../../../posts/ai-native-sdlc-governed-software-delivery/>Coda</a>
+<a href=../../../../_themes/phyllotaxis/posts/ai-native-sdlc-governed-software-delivery/ aria-current=page>Phyllotaxis</a></nav></details></footer><script src=../../js/phyllotaxis.bundle.min.c03fd6354b70a437e2114f1b9c36617eb21db751bde103770655ac53ff728f7f2ffdbfc0d325ad480d061eb3b126f7a8efb3165edb6e11124fec0c1f2eda07f6.js defer integrity="sha512-wD/WNUtwpDfiEU8bnDZhfrIdt1G94QN3BlWsU/9yj38v/b/A0yWtSA0GHrOxJveo77MWXttuERJP7AwfLtoH9g==" crossorigin=anonymous></script><script type=module>
+  const blocks = document.querySelectorAll(".mermaid");
+  if (blocks.length) {
+    const { default: mermaid } = await import("https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs");
+    const dark = document.documentElement.dataset.phyllotaxisScheme === "dark" ||
+      (!document.documentElement.dataset.phyllotaxisScheme && matchMedia("(prefers-color-scheme: dark)").matches);
+    mermaid.initialize({ securityLevel: "strict", theme: dark ? "dark" : "default" });
+    await mermaid.run({ nodes: blocks });
+  }
+</script><script src=../../js/tts.min.bdfb85e4ba900c01c13f9c8b9b0420422af9e965fcf1f02143ee1bf48b3629ed8c7f23ade7e5840f34718ff9d61ec5f637fc471806c4f40c11095cacea05c8b7.js defer integrity="sha512-vfuF5LqQDAHBP5yLmwQgQir56WX88fAhQ+4b9Is2Ke2MfyOt5+WEDzRxj/nWHsX2N/xHGAbE9AwRCVys6gXItw==" crossorigin=anonymous></script></body></html>

@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Home</title><link>https://ryanjennin.gs/</link><description>Recent content on Home</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ryanjennin.gs/index.xml" rel="self" type="application/rss+xml"/><item><title>Clean Architecture</title><link>https://ryanjennin.gs/things/books/clean-architecture/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books/clean-architecture/</guid><description/></item><item><title>The AI-Native Software Development Lifecycle</title><link>https://ryanjennin.gs/things/books/ai-native-software-development-lifecycle/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books/ai-native-software-development-lifecycle/</guid><description/></item><item><title>Android Apps Security: Mitigate Hacking Attacks</title><link>https://ryanjennin.gs/things/books/android-apps-security/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books/android-apps-security/</guid><description/></item><item><title>Beginning Frida</title><link>https://ryanjennin.gs/things/books/begining-frida/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books/begining-frida/</guid><description/></item><item><title>eBPF</title><link>https://ryanjennin.gs/things/tech/ebpf/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/ebpf/</guid><description/></item><item><title>Progressive Web Apps / Assembly / Sockets</title><link>https://ryanjennin.gs/things/tech/webapps/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/webapps/</guid><description/></item><item><title>Software Industry Blog</title><link>https://ryanjennin.gs/verbage/blog/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/verbage/blog/</guid><description/></item><item><title>Swamplands of the Soul</title><link>https://ryanjennin.gs/things/books/swamplands/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books/swamplands/</guid><description/></item><item><title>Tech</title><link>https://ryanjennin.gs/things/tech-item/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech-item/</guid><description/></item><item><title>A New Earth</title><link>https://ryanjennin.gs/things/books/a-new-earth/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books/a-new-earth/</guid><description/></item><item><title>Blockchain</title><link>https://ryanjennin.gs/things/tech/blockchain/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/blockchain/</guid><description/></item><item><title>Books</title><link>https://ryanjennin.gs/things/books-item/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books-item/</guid><description/></item><item><title>Linux Namespaces</title><link>https://ryanjennin.gs/things/tech/namespaces/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/namespaces/</guid><description/></item><item><title>Musings</title><link>https://ryanjennin.gs/verbage/musings/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/verbage/musings/</guid><description/></item><item><title>Mediations - Marcus Aurelius</title><link>https://ryanjennin.gs/things/books/meditations/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books/meditations/</guid><description/></item><item><title>Selfhosted and IaaS</title><link>https://ryanjennin.gs/things/tech/selfhosted/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/selfhosted/</guid><description/></item><item><title>The Pragmatic Programmer</title><link>https://ryanjennin.gs/things/books/pragmatic_programmer/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books/pragmatic_programmer/</guid><description/></item><item><title>Security Keys</title><link>https://ryanjennin.gs/things/tech/keybase/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/keybase/</guid><description/></item><item><title>Tao Te Ching</title><link>https://ryanjennin.gs/things/books/tao-te-ting/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books/tao-te-ting/</guid><description/></item><item><title>Artificial Intelligence / Machine Learning</title><link>https://ryanjennin.gs/things/tech/ai-ml/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/ai-ml/</guid><description/></item><item><title>Linux Phones</title><link>https://ryanjennin.gs/things/tech/linux-phones/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/linux-phones/</guid><description/></item><item><title>The Cathedral &amp; the Bazaar</title><link>https://ryanjennin.gs/things/books/cathedral_bazaar/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books/cathedral_bazaar/</guid><description/></item><item><title>Deprecation as a Discovery Mechanism</title><link>https://ryanjennin.gs/posts/exception-driven-deprecation/</link><pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/exception-driven-deprecation/</guid><description>Make the remaining value of a deprecated tool visible before removing it, without confusing agent guidance with enforceable authorization.</description></item><item><title>The Missing Middle</title><link>https://ryanjennin.gs/2026/12/07/the-missing-middle/</link><pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/2026/12/07/the-missing-middle/</guid><description>What happens when sharing what we know makes it harder to earn a living from it?</description></item><item><title>Contributing to OpenSSF's Guide on AI-Assisted Vulnerability Discovery</title><link>https://ryanjennin.gs/posts/contributing-to-openssf-ai-vulnerability-guide/</link><pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/contributing-to-openssf-ai-vulnerability-guide/</guid><description>What I contributed to the OpenSSF guide on finding and fixing vulnerabilities using AI, and why evidence and execution boundaries matter.</description></item><item><title>The Envelope: Contracts and Trust Boundaries for Agentic AI</title><link>https://ryanjennin.gs/posts/the-envelope-contract-based-agentic-ai/</link><pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/the-envelope-contract-based-agentic-ai/</guid><description>Imagine an AI request travelling between an office validator, supervisor, specialists, security team, executor, and auditor. The envelope is more than paperwork: it carries contracts that keep intelligence separate from authority.</description></item><item><title>Entanglement of Ages: An Invitation to Readers and Editors</title><link>https://ryanjennin.gs/posts/entanglement-of-ages-readers-editors-and-creative-roadmap/</link><pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/entanglement-of-ages-readers-editors-and-creative-roadmap/</guid><description>How Entanglement of Ages grew into four novels, why I&amp;rsquo;m asking for candid editorial feedback, and where visual storytelling might take it.</description></item><item><title>BMAD and Micrantha: Workflow Discipline on a Governed Substrate</title><link>https://ryanjennin.gs/posts/bmad-and-micrantha/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/bmad-and-micrantha/</guid><description>A comparison of BMAD Method and Micrantha: similar execution mechanics, different control boundaries, and an unexpectedly clean composition that neither system was designed around.</description></item><item><title>From AI-Native SDLC to Governed Software Delivery</title><link>https://ryanjennin.gs/posts/ai-native-sdlc-governed-software-delivery/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/ai-native-sdlc-governed-software-delivery/</guid><description>Why I see AI-native delivery as the macro lifecycle while traditional SDLC and product loops remain useful inside specialists—and where governed delivery adds stronger boundaries for evidence, authority, identity, and effects.</description></item><item><title>Globalization and the Problem of Exit</title><link>https://ryanjennin.gs/posts/globalization-and-the-problem-of-exit/</link><pubDate>Thu, 24 Sep 2026 20:15:00 -0700</pubDate><guid>https://ryanjennin.gs/posts/globalization-and-the-problem-of-exit/</guid><description>A systems view of globalization: cross-border data, corporate dependency, AI-mediated networks, planetary resource constraints, and why global coordination should not require global captivity.</description></item><item><title>What If Work Became Optional?</title><link>https://ryanjennin.gs/posts/what-if-work-became-optional/</link><pubDate>Thu, 24 Sep 2026 20:00:00 -0700</pubDate><guid>https://ryanjennin.gs/posts/what-if-work-became-optional/</guid><description>A feasibility thought experiment about an economy where AI does most necessary work, society shares in the productive surplus, and survival is no longer conditional on having a job.</description></item><item><title>Sovereignty Is Having an Exit</title><link>https://ryanjennin.gs/posts/sovereignty-having-an-exit/</link><pubDate>Tue, 15 Sep 2026 10:00:00 -0700</pubDate><guid>https://ryanjennin.gs/posts/sovereignty-having-an-exit/</guid><description>A practical view of digital sovereignty built around portability, rebuildability, and keeping services replaceable rather than trying to self-host everything.</description></item><item><title>Testing an Agentic Governance Boundary: 7 + 27 + 24 Anthesis Scenarios</title><link>https://ryanjennin.gs/posts/anthesis-governance-demo/</link><pubDate>Sun, 26 Jul 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/anthesis-governance-demo/</guid><description>Anthesis Governance Lab separates three public proof surfaces: 7 canonical policy cases, 9 packs with 27 broader governance scenarios, and 24 deterministic inference-integrity cases.</description></item><item><title>Building Dubnium: An Agentic Orchestrator</title><link>https://ryanjennin.gs/posts/dubnium-agentic-orchestrator/</link><pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/dubnium-agentic-orchestrator/</guid><description>The second post in the Dubnium series: separating inference, orchestration, policy, memory, specialists, and effects so agentic work remains understandable.</description></item><item><title>Building Dubnium: Scheduling Agentic Work</title><link>https://ryanjennin.gs/posts/dubnium-agentic-scheduling/</link><pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/dubnium-agentic-scheduling/</guid><description>The third post in the Dubnium series: keeping time-based triggers small while routing complex work through explicit workflow, policy, evidence, and execution boundaries.</description></item><item><title>Interviews and All That Kind of Crap</title><link>https://ryanjennin.gs/2026/07/06/interviews-and-all-that-kind-of-crap/</link><pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/2026/07/06/interviews-and-all-that-kind-of-crap/</guid><description>If you want to know the truth, interviews are a phony communication surface. Maybe AI could actually make them less phony — not by pretending to be you, but by helping you figure out what to say before some guy in a tie stares at you.</description></item><item><title>Building Dubnium: A Super Workstation With Modes</title><link>https://ryanjennin.gs/posts/dubnium-super-server/</link><pubDate>Mon, 29 Jun 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/dubnium-super-server/</guid><description>Dubnium is a NixOS machine that acts as workstation, local AI node, automation host, and lab substrate without collapsing into opaque personal infrastructure.</description></item><item><title>Three Can Create</title><link>https://ryanjennin.gs/2026/05/31/three-can-create/</link><pubDate>Sun, 31 May 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/2026/05/31/three-can-create/</guid><description>&lt;div class="center"&gt;
+&lt;img src="./image/musings/three-can-create.png" alt="Three Can Create" /&gt;
+&lt;/div&gt;&lt;br /&gt;
+
+&lt;p&gt;The world keeps trying to sell me binaries.&lt;/p&gt;
+&lt;p&gt;One and zero. True and false. Self and other. Light and dark. Male and female. Signal and noise.&lt;/p&gt;
+&lt;p&gt;The annoying part is that binary is useful. That is how these things get you.
+It helps us classify and survive.&lt;/p&gt;</description></item><item><title>The Tubes, or Whatever</title><link>https://ryanjennin.gs/2026/05/24/the-tubes-or-whatever/</link><pubDate>Sun, 24 May 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/2026/05/24/the-tubes-or-whatever/</guid><description>&lt;p&gt;The funny thing is, everybody keeps saying we&amp;rsquo;re in the foothills. That kills
+me. The foothills. Like we&amp;rsquo;re all on some healthy little hike with trail mix and
+expensive boots and somebody&amp;rsquo;s dad checking the map.&lt;/p&gt;
+&lt;p&gt;We&amp;rsquo;re not in the foothills. We&amp;rsquo;re in the tubes. That&amp;rsquo;s what nobody wants to
+admit.&lt;/p&gt;</description></item><item><title>CareerOps: Building a Governed AI-Assisted Job Application Pipeline</title><link>https://ryanjennin.gs/posts/careerops-governed-ai-assisted-job-application-pipeline/</link><pubDate>Mon, 18 May 2026 11:30:00 -0700</pubDate><guid>https://ryanjennin.gs/posts/careerops-governed-ai-assisted-job-application-pipeline/</guid><description>How a false-precision resume failure led to a governed CareerOps system built around canonical truth, reusable prompt sequences, spreadsheet state, overlays, staged resume tailoring, and human submission.</description></item><item><title>Git Is Becoming an Execution Surface</title><link>https://ryanjennin.gs/posts/git-execution-surface/</link><pubDate>Fri, 03 Apr 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/git-execution-surface/</guid><description>Why branch names, commit metadata, and other Git inputs should be treated as untrusted data once automation, shells, and privileged runtimes start interpreting them.</description></item><item><title>Mobuild Envuscator and Digitalis</title><link>https://ryanjennin.gs/posts/mobuild-envuscator-and-digitalis/</link><pubDate>Mon, 30 Mar 2026 12:00:00 -0700</pubDate><guid>https://ryanjennin.gs/posts/mobuild-envuscator-and-digitalis/</guid><description>Why I built Mobuild Envuscator and Mobuild Digitalis: two tools aimed at the same mobile security problem from different sides.</description></item><item><title>Anthesis Update: Memory, Governance, and Beyond the SDLC</title><link>https://ryanjennin.gs/posts/anthesis-rfc-governance-update/</link><pubDate>Fri, 27 Mar 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/anthesis-rfc-governance-update/</guid><description>A March 2026 Anthesis update covering the move from expensive one-shot subagent workflows toward memory authority rules, external tool adapters, loop contracts, SSDF integration, Phloem decision records, tracks, gittuf, and session replay.</description></item><item><title>Designing Secure Authentication Systems: Architecture, Threat Models, and Operational Lessons</title><link>https://ryanjennin.gs/posts/secure-auth-systems-reference/</link><pubDate>Fri, 20 Mar 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/secure-auth-systems-reference/</guid><description>Architecture and operational guidance for building authentication systems that limit damage, detect compromise, and recover cleanly.</description></item><item><title>Quiet Presence: A Personal Reason for Building a Controlled Booking System</title><link>https://ryanjennin.gs/posts/quiet-presence-app-systems/</link><pubDate>Fri, 20 Mar 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/quiet-presence-app-systems/</guid><description>A personal introduction followed by a technical walkthrough of Quiet Presence: AI-assisted development, static pages, Pages Functions, D1 workflow state, admin-controlled scheduling, and client preference capture.</description></item><item><title>Why I Built Entrobert Music</title><link>https://ryanjennin.gs/posts/entrobert-music/</link><pubDate>Fri, 20 Mar 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/entrobert-music/</guid><description>The reason entrobertmusic.com exists: a practical music side hustle, a way to play with more bands, and a bridge between songwriting, rehearsal work, and audio software.</description></item><item><title>Legacy Systems in the Real World: Why Rewrites Fail and What Actually Drives Change</title><link>https://ryanjennin.gs/posts/legacy-system-insights/</link><pubDate>Mon, 16 Mar 2026 14:50:56 -0700</pubDate><guid>https://ryanjennin.gs/posts/legacy-system-insights/</guid><description>A practical look at legacy systems through the lenses of incentives, trust, incremental change, rewrite risk, and observability.</description></item><item><title>Modern Mobile Hardening</title><link>https://ryanjennin.gs/posts/modern-mobile-hardening/</link><pubDate>Thu, 12 Mar 2026 15:48:35 -0700</pubDate><guid>https://ryanjennin.gs/posts/modern-mobile-hardening/</guid><description>A lifecycle-based model for mobile security that treats the client as hostile and keeps trust anchored in backend policy.</description></item><item><title>Threat Modeling AI as an Engineering Coprocessor</title><link>https://ryanjennin.gs/posts/threat-modeling-ai-engineering-coprocessor/</link><pubDate>Sun, 08 Mar 2026 15:56:12 -0800</pubDate><guid>https://ryanjennin.gs/posts/threat-modeling-ai-engineering-coprocessor/</guid><description>How to treat AI as an untrusted engineering coprocessor and apply supply-chain-grade controls across the SDLC.</description></item><item><title>Fatherless: A Book and Movie Trilogy</title><link>https://ryanjennin.gs/posts/fatherless-book-movie-trilogy/</link><pubDate>Thu, 05 Mar 2026 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/fatherless-book-movie-trilogy/</guid><description>The origins, themes, and current state of Fatherless as a combined book and film trilogy project.</description></item><item><title>AI SDLC: automating the grind</title><link>https://ryanjennin.gs/posts/ai-sdlc/</link><pubDate>Tue, 30 Dec 2025 15:56:12 -0800</pubDate><guid>https://ryanjennin.gs/posts/ai-sdlc/</guid><description>Why software delivery feels like a grind loop and how AI can help teams preserve context across the SDLC.</description></item><item><title>Software Architecture for Independence</title><link>https://ryanjennin.gs/posts/software-architecture/</link><pubDate>Thu, 17 Apr 2025 12:25:55 -0700</pubDate><guid>https://ryanjennin.gs/posts/software-architecture/</guid><description>Clean Architecture matters when it protects useful policies from replaceable details. Lessons from authentication, legacy migration, product platforms, and AI.</description></item><item><title>Hockey 2.0</title><link>https://ryanjennin.gs/posts/hockey/</link><pubDate>Thu, 31 Aug 2023 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/hockey/</guid><description>What I learned returning to hockey as an adult, from skating mechanics to league culture.</description></item><item><title>AI and Nano</title><link>https://ryanjennin.gs/posts/ai-for-nanotech/</link><pubDate>Sun, 11 Sep 2022 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/ai-for-nanotech/</guid><description>A grounded look at AI in nanoscale materials and manufacturing, with speculative molecular-manufacturing scenarios kept separate from current capabilities.</description></item><item><title>Friday Frida Hacking without the Why</title><link>https://ryanjennin.gs/posts/friday-frida-hack/</link><pubDate>Tue, 06 Sep 2022 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/friday-frida-hack/</guid><description>A practical Frida walkthrough showing why mobile clients are instrumentable and why sensitive policy belongs on the server.</description></item><item><title>Eyespie (formerly Scouter)</title><link>https://ryanjennin.gs/posts/scouter-demo/</link><pubDate>Sat, 14 Aug 2021 00:03:52 -0700</pubDate><guid>https://ryanjennin.gs/posts/scouter-demo/</guid><description>A prototype image-based social game that evolved through multiple rewrites toward an offline-first, ML-assisted MVP.</description></item><item><title>Sandbox Demo</title><link>https://ryanjennin.gs/archive/sandcastle-util-demo/</link><pubDate>Thu, 29 Jul 2021 20:09:25 -0700</pubDate><guid>https://ryanjennin.gs/archive/sandcastle-util-demo/</guid><description>&lt;p&gt;A utility from &lt;a href="https://micrantha.com"&gt;Micrantha&lt;/a&gt; for creating reusable isolated
+development environments.&lt;/p&gt;
+&lt;p&gt;This is basically an easy to use abstraction around &lt;a href="https://docker.com"&gt;docker&lt;/a&gt; with some extra perks.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;file synchronization that follows symlinks&lt;/li&gt;
+&lt;li&gt;keep package manager and system dependencies isolated from host&lt;/li&gt;
+&lt;li&gt;reusable state that can also be persisted as a &amp;lsquo;sandcastle&amp;rsquo; for other sandboxes&lt;/li&gt;
+&lt;li&gt;consistent user file permissions with the host&lt;/li&gt;
+&lt;li&gt;better time tracking with &lt;a href="https://taskwarrior.org/"&gt;taskwarrior&lt;/a&gt; timewarrior scripts&lt;/li&gt;
+&lt;li&gt;write it how I would want it (did not like other tools)
+
+
+
+ &lt;br&gt;&lt;br&gt;
+ &lt;p&gt;&lt;em&gt;Demo video currently unavailable.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Man-in-the-Middle</title><link>https://ryanjennin.gs/posts/mitm/</link><pubDate>Thu, 18 Feb 2021 11:18:10 -0800</pubDate><guid>https://ryanjennin.gs/posts/mitm/</guid><description>A practical overview of MITM attacks, their network-layer mechanics, and the mitigations that actually matter.</description></item><item><title>Alternate Keyboard</title><link>https://ryanjennin.gs/posts/alternate-keyboard/</link><pubDate>Tue, 19 Jan 2021 15:08:38 -0800</pubDate><guid>https://ryanjennin.gs/posts/alternate-keyboard/</guid><description>Why I switched to Colemak, how I trained it, and why a programmable split keyboard made the change easier.</description></item><item><title>Guitar Suite Demos</title><link>https://ryanjennin.gs/posts/old-demos/</link><pubDate>Mon, 11 Jan 2021 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/old-demos/</guid><description>An old demo reel from a cross-platform music app project built long before the current stack.</description></item><item><title>modd: daemon for reloading</title><link>https://ryanjennin.gs/archive/modd-live-coding/</link><pubDate>Sun, 10 Jan 2021 14:46:43 -0800</pubDate><guid>https://ryanjennin.gs/archive/modd-live-coding/</guid><description>&lt;p&gt;One of my favourite tools now is &lt;a href="https://github.com/cortesi/modd"&gt;modd&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Why is it so great? It &lt;strong&gt;does one job, and it does it well&lt;/strong&gt;, in proper unix fashion.&lt;/p&gt;
+&lt;p&gt;Monitoring a file-system and running a daemon that reloads if anything changes.&lt;/p&gt;
+&lt;p&gt;Also in proper Unix fashion, the daemon is sent a configurable &lt;code&gt;SIGHUP&lt;/code&gt; when a file changes.&lt;/p&gt;</description></item><item><title>Blockchain Mesh Networks</title><link>https://ryanjennin.gs/posts/blockchain-mesh-internet/</link><pubDate>Fri, 18 Sep 2020 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/blockchain-mesh-internet/</guid><description>A corrected look at where mesh networking ends and optional blockchain incentives or settlement begin.</description></item><item><title>Git Notes Storage</title><link>https://ryanjennin.gs/posts/git-notes-as-version-tool-storage/</link><pubDate>Thu, 25 Jun 2020 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/git-notes-as-version-tool-storage/</guid><description>Using git notes as a lightweight place to store build metadata without polluting the main repository history.</description></item><item><title>Audit</title><link>https://ryanjennin.gs/posts/audit/</link><pubDate>Mon, 27 Jan 2020 22:14:09 -0800</pubDate><guid>https://ryanjennin.gs/posts/audit/</guid><description>A redirect and cleanup stub for older blog URLs that no longer map to standalone posts.</description></item><item><title>Mirroring git with Jenkins</title><link>https://ryanjennin.gs/posts/jenkins-git-mirror/</link><pubDate>Fri, 05 Jul 2019 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/jenkins-git-mirror/</guid><description>Using Jenkins pipeline jobs to mirror Git repositories across multiple remotes on a schedule without disabling SSH host verification.</description></item><item><title>Favourite 'nixisms</title><link>https://ryanjennin.gs/posts/favourite-nixisms/</link><pubDate>Mon, 05 Nov 2018 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/favourite-nixisms/</guid><description>A running list of Unix habits, tools, and conventions that make Unix-like systems feel durable and elegant.</description></item><item><title>Deploy Docker Registry with Dokku</title><link>https://ryanjennin.gs/archive/deploy-docker-registry-in-dokku/</link><pubDate>Mon, 19 Feb 2018 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/archive/deploy-docker-registry-in-dokku/</guid><description>&lt;h2 id="prerequisites"&gt;Prerequisites&lt;/h2&gt;
+&lt;p&gt;You&amp;rsquo;ll need to prepare a bit.&lt;/p&gt;
+&lt;hr&gt;
+&lt;ol&gt;
+&lt;li&gt;A local path on the server to store registry data. For example: &lt;code&gt;/mydir/registry&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.docker.com/community-edition#/download"&gt;Docker&lt;/a&gt; installed on the client and server machine&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://dokku.com/docs/"&gt;Dokku&lt;/a&gt; installed on the server&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id="for-authentication"&gt;For Authentication&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;httpasswd command is installed&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id="for-an-external-registry"&gt;For an External Registry&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Dokku &lt;a href="https://github.com/dokku/dokku-letsencrypt"&gt;letsencrypt plugin&lt;/a&gt; installed&lt;/li&gt;
+&lt;li&gt;A working domain name pointing to the dokku app. For example, &lt;em&gt;&lt;a href="https://registry.mydomain.com"&gt;https://registry.mydomain.com&lt;/a&gt;&lt;/em&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id="create-the-dokku-app"&gt;Create the dokku app&lt;/h3&gt;
+&lt;p&gt;Create the dokku app and retag a pre-existing repository image to it.
+To persist data, a volume is used.&lt;/p&gt;</description></item><item><title>Fortunes on Slack</title><link>https://ryanjennin.gs/posts/fortunes-microservice/</link><pubDate>Mon, 22 Jan 2018 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/fortunes-microservice/</guid><description>A small Go microservice that serves classic Unix fortunes through an HTTP API and a Slack slash command.</description></item><item><title>Microsoft Dev Stack on macOS</title><link>https://ryanjennin.gs/archive/microsoft-dev-stack-macos/</link><pubDate>Sun, 27 Nov 2016 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/archive/microsoft-dev-stack-macos/</guid><description>&lt;p&gt;Gonna evangelize a little bit.&lt;/p&gt;
+&lt;p&gt;When &lt;a href="http://microsoft.com"&gt;Microsoft&lt;/a&gt; bought Xamarin, they did not underestimate the power of &lt;a href="https://www.xamarin.com/forms"&gt;Xamarin.Forms&lt;/a&gt; for building cross platform UIs. Now with the release of Visual Studio for macOS and the Dotnet Core, its looks like its going to stay alive.&lt;/p&gt;</description></item><item><title>Hugo + Dokku + Wercker = Goodness</title><link>https://ryanjennin.gs/archive/hugo-dokku-wercker-goodness/</link><pubDate>Wed, 22 Jun 2016 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/archive/hugo-dokku-wercker-goodness/</guid><description>&lt;h2 id="hugo"&gt;&lt;a href="http://gohugo.io"&gt;Hugo&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Hugo is a static site generator with many powerful features like archtypes, themes, customization, etc.&lt;/p&gt;
+&lt;p&gt;Combined with tools like &lt;a href="http://bower.io"&gt;bower&lt;/a&gt; and &lt;a href="http://brunch.io"&gt;brunch&lt;/a&gt; it makes for a pretty powerful app that could be more than a blog.&lt;/p&gt;
+&lt;p&gt;The workflow is simple - build your assets with brunch, run the hugo generator.
+The end result is a complete static html site you can deploy.&lt;/p&gt;</description></item><item><title>c hacking: polymorphing 2</title><link>https://ryanjennin.gs/archive/c-hacking-polymoriphing-2/</link><pubDate>Wed, 02 Dec 2015 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/archive/c-hacking-polymoriphing-2/</guid><description>&lt;p&gt;While working on &lt;a href="http://github.com/ryjen/cparse"&gt;cparse&lt;/a&gt; I found another nifty way to sort of simulate polymorphism.&lt;/p&gt;
+&lt;h1 id="cparse"&gt;cparse&lt;/h1&gt;
+&lt;p&gt;Another exercise in futility, a C implementation for the REST api at &lt;a href="http://parse.com"&gt;parse.com&lt;/a&gt;. Really the core of it is a web client and an object structure using json.&lt;/p&gt;</description></item><item><title>Elixir and Phoenix</title><link>https://ryanjennin.gs/posts/elixir-and-phoenix/</link><pubDate>Wed, 09 Sep 2015 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/elixir-and-phoenix/</guid><description>An experiment building a lightweight chat app in Elixir and Phoenix to explore the Erlang VM.</description></item><item><title>Poor Man's Polymorphism</title><link>https://ryanjennin.gs/archive/poor-man-s-polymorphism/</link><pubDate>Fri, 30 Nov 2012 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/archive/poor-man-s-polymorphism/</guid><description>&lt;p&gt;Found out that C structs can be casted between each other if the &lt;strong&gt;field types and ordering are the same&lt;/strong&gt;. It is not portable code, but you can start too see how and why the virtual table and object oriented programming evolved in c++.&lt;/p&gt;</description></item><item><title>Crafting a Game With CraftyJS</title><link>https://ryanjennin.gs/archive/crafting-a-game-with-craftyjs/</link><pubDate>Sat, 17 Nov 2012 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/archive/crafting-a-game-with-craftyjs/</guid><description>&lt;h4 id="introduction"&gt;Introduction&lt;/h4&gt;
+&lt;p&gt;Briefly going to mention a javascript game engine called &lt;a href="http://craftyjs.com/"&gt;CraftyJS&lt;/a&gt; that I&amp;rsquo;ve been playing with the past couple of days.&lt;/p&gt;
+&lt;p&gt;Has the usual suspects like Entity Component System, Collision, Sprite Maps, etc.&lt;/p&gt;
+&lt;h4 id="the-project"&gt;The Project&lt;/h4&gt;
+&lt;p&gt;&lt;a href="https://amos.ryanjennin.gs"&gt;Amos the Alien&lt;/a&gt; is a small demo I made.&lt;/p&gt;</description></item><item><title>C Sqlite Tricks</title><link>https://ryanjennin.gs/archive/c-sqlite-tricks/</link><pubDate>Tue, 15 May 2012 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/archive/c-sqlite-tricks/</guid><description>&lt;h4 id="introduction"&gt;Introduction&lt;/h4&gt;
+&lt;p&gt;Thought I would share some tricks I use for easy data CRUD&amp;rsquo;s in C. I&amp;rsquo;m using Sqlite here, but could apply to any database.&lt;/p&gt;
+&lt;p&gt;Not saying its the best approach at all (nor &lt;a href="https://github.com/ryjen/db"&gt;ryjen/db&lt;/a&gt;), this is just how it evolved for me.&lt;/p&gt;</description></item><item><title>Best Programming Quotes</title><link>https://ryanjennin.gs/posts/best-programming-quotes/</link><pubDate>Tue, 10 Apr 2012 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/posts/best-programming-quotes/</guid><description>A personal collection of programming quotes about craft, simplicity, bugs, and engineering reality.</description></item><item><title/><link>https://ryanjennin.gs/scouter/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/scouter/</guid><description>&lt;h1 id="scouter"&gt;Scouter&lt;/h1&gt;
+&lt;p&gt;Alternatively Eye Spy, iSpy, PicPatrol, CamAgent.&lt;/p&gt;
+&lt;h2 id="motivations"&gt;Motivations&lt;/h2&gt;
+&lt;p&gt;Mostly to use machine learning and potentially build or strengthen an image classification model.&lt;/p&gt;
+&lt;p&gt;It is based on the classic game of &amp;ldquo;I Spy&amp;rdquo; and a good way to discover new things about your environment.&lt;/p&gt;</description></item><item><title>About</title><link>https://ryanjennin.gs/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/about/</guid><description>Background on Ryan Jennings, his work, interests, and the personal context behind the site.</description></item><item><title>Cracking the Coding Interview</title><link>https://ryanjennin.gs/things/books/cracking-code-interview/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books/cracking-code-interview/</guid><description/></item><item><title>Cross Platform Mobile Frameworks</title><link>https://ryanjennin.gs/things/tech/mobile-xpf/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/mobile-xpf/</guid><description/></item><item><title>Drawings</title><link>https://ryanjennin.gs/art/doodles/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/art/doodles/</guid><description>&lt;div id="doodles"&gt;
+
+ &lt;div class="slider"&gt;
+
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/lake_hu_2c6d5672899b8e30.webp 960w, https://ryanjennin.gs/image/doodles/lake_hu_e75d755235eddb25.webp 2122w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/lake_hu_cfac88ba6d4c4972.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/lake_hu_879bc50e8d3e142c.jpg 960w, https://ryanjennin.gs/image/doodles/lake_hu_cfac88ba6d4c4972.jpg 2122w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Lake Scene"
+ width="2122"
+ height="1482"
+ fetchpriority="high"
+ loading="eager"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Lake Scene&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/gerty_hu_c7e4161d75e02403.webp 960w, https://ryanjennin.gs/image/doodles/gerty_hu_7d5550a26044615a.webp 3024w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/gerty_hu_fda5d68ce0b20899.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/gerty_hu_ca4822a1b037e15d.jpg 960w, https://ryanjennin.gs/image/doodles/gerty_hu_fda5d68ce0b20899.jpg 3024w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Gerty: A Portrait"
+ width="3024"
+ height="3721"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Gerty: A Portrait&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/flowoman_hu_21c594c92a611a70.webp 960w, https://ryanjennin.gs/image/doodles/flowoman_hu_224337903137d22c.webp 1000w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/flowoman_hu_f7931ab8af55d934.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/flowoman_hu_c2e19d63cec5cc4e.jpg 960w, https://ryanjennin.gs/image/doodles/flowoman_hu_f7931ab8af55d934.jpg 1000w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Flow Woman"
+ width="1000"
+ height="2016"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Flow Woman&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/rose_hu_cf7dd36029b3a025.webp 960w, https://ryanjennin.gs/image/doodles/rose_hu_c5c593696c207c7d.webp 1000w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/rose_hu_f40fe79f311a8698.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/rose_hu_530aadf4be07d618.jpg 960w, https://ryanjennin.gs/image/doodles/rose_hu_f40fe79f311a8698.jpg 1000w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Rose Blades"
+ width="1000"
+ height="1896"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Rose Blades&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/heart-spirals_hu_55911090bbe59d27.webp 382w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/heart-spirals_hu_5736bf405ec6de4a.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/heart-spirals_hu_5736bf405ec6de4a.jpg 382w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Heart Spirals"
+ width="382"
+ height="452"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Heart Spirals&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/tendrils_hu_6117fe2e08a789aa.webp 960w, https://ryanjennin.gs/image/doodles/tendrils_hu_632eb43dfb119c47.webp 1848w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/tendrils_hu_ab877820d981d075.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/tendrils_hu_516323a885010ef9.jpg 960w, https://ryanjennin.gs/image/doodles/tendrils_hu_ab877820d981d075.jpg 1848w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Amphibian Hand Hair"
+ width="1848"
+ height="1700"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Amphibian Hand Hair&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/osteriches_hu_a75ceefaeebadd09.webp 960w, https://ryanjennin.gs/image/doodles/osteriches_hu_603438db21e4cdeb.webp 1800w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/osteriches_hu_e932effa1c15485c.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/osteriches_hu_bfd22edb42b454ad.jpg 960w, https://ryanjennin.gs/image/doodles/osteriches_hu_e932effa1c15485c.jpg 1800w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Osterich Tribe"
+ width="1800"
+ height="1086"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Osterich Tribe&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/owl_hu_32494e13cfad3a53.webp 960w, https://ryanjennin.gs/image/doodles/owl_hu_c37f1ae2b3f58d62.webp 2117w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/owl_hu_eca05e4839bedb42.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/owl_hu_edae230c0aeaa5b1.jpg 960w, https://ryanjennin.gs/image/doodles/owl_hu_eca05e4839bedb42.jpg 2117w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Owl of Me (Me-Owl)"
+ width="2117"
+ height="2822"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Owl of Me (Me-Owl)&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/osterich_hu_1b39855d29b74789.webp 960w, https://ryanjennin.gs/image/doodles/osterich_hu_f0aac94bed447a7a.webp 1200w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/osterich_hu_36bc0051b5f43cea.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/osterich_hu_fd8e45e8317473cd.jpg 960w, https://ryanjennin.gs/image/doodles/osterich_hu_36bc0051b5f43cea.jpg 1200w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Osterich Portrait"
+ width="1200"
+ height="1837"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Osterich Portrait&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/quacker_hu_2031da9632dffc9c.webp 960w, https://ryanjennin.gs/image/doodles/quacker_hu_5775ff38c749be7b.webp 1000w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/quacker_hu_52c9e91f6b6e0012.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/quacker_hu_d97cbccce07cdbd1.jpg 960w, https://ryanjennin.gs/image/doodles/quacker_hu_52c9e91f6b6e0012.jpg 1000w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Crumby Quacker"
+ width="1000"
+ height="1333"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Crumby Quacker&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/gerty2_hu_b3e061b4b430dc24.webp 960w, https://ryanjennin.gs/image/doodles/gerty2_hu_db8462e003043f1b.webp 1000w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/gerty2_hu_72b6f60816969800.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/gerty2_hu_8260186bbde3e045.jpg 960w, https://ryanjennin.gs/image/doodles/gerty2_hu_72b6f60816969800.jpg 1000w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Gertrude: Don&amp;#39;t be Rude"
+ width="1000"
+ height="750"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Gertrude: Don&amp;#39;t be Rude&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/birch_hu_c4d5f1c77466c95a.webp 960w, https://ryanjennin.gs/image/doodles/birch_hu_4eb7ee3d3d9c9555.webp 1588w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/birch_hu_bcb1729f1581373.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/birch_hu_56707ffb2a47501f.jpg 960w, https://ryanjennin.gs/image/doodles/birch_hu_bcb1729f1581373.jpg 1588w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Birch Bark"
+ width="1588"
+ height="1980"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Birch Bark&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/worm-cells_hu_858519c977ebc6ee.webp 960w, https://ryanjennin.gs/image/doodles/worm-cells_hu_40b6e37016f7d62c.webp 1654w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/worm-cells_hu_84baf9127a471a1b.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/worm-cells_hu_614cba110eaf638b.jpg 960w, https://ryanjennin.gs/image/doodles/worm-cells_hu_84baf9127a471a1b.jpg 1654w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Worm Cells"
+ width="1654"
+ height="1900"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Worm Cells&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/stunt-ark_hu_834de910535d70a6.webp 960w, https://ryanjennin.gs/image/doodles/stunt-ark_hu_d4e62cd310b1eb82.webp 2000w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/stunt-ark_hu_9b4d65dc2197b742.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/stunt-ark_hu_671df27a63ab7bf8.jpg 960w, https://ryanjennin.gs/image/doodles/stunt-ark_hu_9b4d65dc2197b742.jpg 2000w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Stuntman Missing Noah&amp;#39;s Ark"
+ width="2000"
+ height="1410"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Stuntman Missing Noah&amp;#39;s Ark&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/mother_hu_e7dfd6ef973bd636.webp 960w, https://ryanjennin.gs/image/doodles/mother_hu_b23dd0b01873912e.webp 1000w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/mother_hu_72feaae9c70cebb7.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/mother_hu_bc3b8c490bbda01b.jpg 960w, https://ryanjennin.gs/image/doodles/mother_hu_72feaae9c70cebb7.jpg 1000w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Moth of Her (mother)"
+ width="1000"
+ height="1333"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Moth of Her (mother)&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/stardum_hu_2667ad3980f301a.webp 960w, https://ryanjennin.gs/image/doodles/stardum_hu_bd1c8c6a275067ba.webp 1062w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/stardum_hu_1fbf6d8294049d80.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/stardum_hu_41773d0695714114.jpg 960w, https://ryanjennin.gs/image/doodles/stardum_hu_1fbf6d8294049d80.jpg 1062w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Stardum: Moon Eating"
+ width="1062"
+ height="1001"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Stardum: Moon Eating&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/black-flower_hu_27af85ae9a509a68.webp 960w, https://ryanjennin.gs/image/doodles/black-flower_hu_93c91193a7438e9.webp 2117w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/black-flower_hu_932ff9a91fb1e559.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/black-flower_hu_31cdfb016d6131d1.jpg 960w, https://ryanjennin.gs/image/doodles/black-flower_hu_932ff9a91fb1e559.jpg 2117w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Black Hole Brain Flower"
+ width="2117"
+ height="2822"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Black Hole Brain Flower&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/dino-rock-sex_hu_7ddf9d5987fec1bd.webp 874w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/dino-rock-sex_hu_9eaab9c19c7d08c7.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/dino-rock-sex_hu_9eaab9c19c7d08c7.jpg 874w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Dinosaurus, Rock, Sex Transfusion"
+ width="874"
+ height="2240"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Dinosaurus, Rock, Sex Transfusion&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/cube_hu_78d70edac8fc9a31.webp 960w, https://ryanjennin.gs/image/doodles/cube_hu_3cdb99200a749e13.webp 1862w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/cube_hu_57a607be1bb8c877.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/cube_hu_b1b342e44dfa7684.jpg 960w, https://ryanjennin.gs/image/doodles/cube_hu_57a607be1bb8c877.jpg 1862w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Cube Glaze"
+ width="1862"
+ height="1690"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Cube Glaze&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/droid_hu_af91d4d5c984f2c3.webp 529w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/droid_hu_bae1b994f42e7f40.png"
+ srcset="https://ryanjennin.gs/image/doodles/droid_hu_bae1b994f42e7f40.png 529w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Droid, Card, Watercolour"
+ width="529"
+ height="736"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Droid, Card, Watercolour&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/pi_hu_da8baa8c1d94a7e5.webp 651w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/pi_hu_24fd18ab02e2613e.png"
+ srcset="https://ryanjennin.gs/image/doodles/pi_hu_24fd18ab02e2613e.png 651w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Greek Upside Down Smile Pi"
+ width="651"
+ height="675"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Greek Upside Down Smile Pi&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/logs_hu_9383cae4082edf58.webp 960w, https://ryanjennin.gs/image/doodles/logs_hu_fe936d9f02d1dc1.webp 2086w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/logs_hu_6675225a2606883d.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/logs_hu_81864a689e5c12cd.jpg 960w, https://ryanjennin.gs/image/doodles/logs_hu_6675225a2606883d.jpg 2086w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Logs"
+ width="2086"
+ height="1508"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Logs&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/penelopy_hu_318670ea9a64c485.webp 960w, https://ryanjennin.gs/image/doodles/penelopy_hu_5c25ce43ca1706f6.webp 2819w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/penelopy_hu_ec59eb401303a76e.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/penelopy_hu_4c7edb188c105667.jpg 960w, https://ryanjennin.gs/image/doodles/penelopy_hu_ec59eb401303a76e.jpg 2819w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Penelopy: A Rough Trade"
+ width="2819"
+ height="3782"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Penelopy: A Rough Trade&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/naked-dream_hu_e949f338ace819f9.webp 960w, https://ryanjennin.gs/image/doodles/naked-dream_hu_74e71f86df433191.webp 1022w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/naked-dream_hu_81e809dcdd696cfc.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/naked-dream_hu_f65d88848be0c71.jpg 960w, https://ryanjennin.gs/image/doodles/naked-dream_hu_81e809dcdd696cfc.jpg 1022w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="&amp;#39;arnie from the (Tan) Club"
+ width="1022"
+ height="3078"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;&amp;#39;arnie from the (Tan) Club&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/clouds_hu_c4e072efccf87a6e.webp 559w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/clouds_hu_a7c49d08711b064b.png"
+ srcset="https://ryanjennin.gs/image/doodles/clouds_hu_a7c49d08711b064b.png 559w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Clouds, Card, Watercolour"
+ width="559"
+ height="765"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Clouds, Card, Watercolour&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/bones_hu_1871868614618d9a.webp 715w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/bones_hu_d5660103635245ff.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/bones_hu_d5660103635245ff.jpg 715w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Brain Casing, Cracked"
+ width="715"
+ height="997"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Brain Casing, Cracked&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/joker_hu_525aa3d09f878b31.webp 428w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/joker_hu_c345aefa34008740.png"
+ srcset="https://ryanjennin.gs/image/doodles/joker_hu_c345aefa34008740.png 428w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Joker and the Thief"
+ width="428"
+ height="586"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Joker and the Thief&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/ca-nada_hu_e6a73ffc2f35a7ea.webp 960w, https://ryanjennin.gs/image/doodles/ca-nada_hu_ed2f551395049e4e.webp 2033w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/ca-nada_hu_afa3643faac83778.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/ca-nada_hu_47c73fa8a4fa624e.jpg 960w, https://ryanjennin.gs/image/doodles/ca-nada_hu_afa3643faac83778.jpg 2033w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Can, but Nada"
+ width="2033"
+ height="1354"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Can, but Nada&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/crapola_hu_b75792e9c6d799db.webp 588w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/crapola_hu_53b12952369e213.png"
+ srcset="https://ryanjennin.gs/image/doodles/crapola_hu_53b12952369e213.png 588w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Life for Breakfast"
+ width="588"
+ height="880"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Life for Breakfast&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/treble_hu_7ec948f072b79f29.webp 670w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/treble_hu_bed158221fd30f9d.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/treble_hu_bed158221fd30f9d.jpg 670w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Treble Clef: Art in itself"
+ width="670"
+ height="1153"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Treble Clef: Art in itself&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/apocolypse_hu_186793543e092ec1.webp 960w, https://ryanjennin.gs/image/doodles/apocolypse_hu_2222e8aaf254710d.webp 2876w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/apocolypse_hu_a59ef29815a5d691.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/apocolypse_hu_ba2713aab9c8cc47.jpg 960w, https://ryanjennin.gs/image/doodles/apocolypse_hu_a59ef29815a5d691.jpg 2876w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Happiness in Apocolypse"
+ width="2876"
+ height="2454"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Happiness in Apocolypse&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/venus_hu_3f8c4a0caa109259.webp 960w, https://ryanjennin.gs/image/doodles/venus_hu_8c2a8dab9d9f1ff3.webp 1000w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/venus_hu_509e4b602fdfcc96.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/venus_hu_9cc1ce8af29923b3.jpg 960w, https://ryanjennin.gs/image/doodles/venus_hu_509e4b602fdfcc96.jpg 1000w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="The Other Side"
+ width="1000"
+ height="1333"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;The Other Side&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/imperial_hu_803d0036be28381b.webp 960w, https://ryanjennin.gs/image/doodles/imperial_hu_3a742a619388ead6.webp 1000w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/imperial_hu_cbb65af8ef8d56e2.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/imperial_hu_f1c745051c5d6286.jpg 960w, https://ryanjennin.gs/image/doodles/imperial_hu_cbb65af8ef8d56e2.jpg 1000w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Imp Ear, Real"
+ width="1000"
+ height="858"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Imp Ear, Real&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class="slide"&gt;
+ &lt;picture&gt;
+ &lt;source type="image/webp" srcset="https://ryanjennin.gs/image/doodles/portrait_hu_eb2e6e6a6b528351.webp 960w, https://ryanjennin.gs/image/doodles/portrait_hu_a682ff72dd2bb3c2.webp 1000w" sizes="(min-width: 900px) 820px, 100vw"&gt;
+ &lt;img
+ src="https://ryanjennin.gs/image/doodles/portrait_hu_eec6ccb99b4223ca.jpg"
+ srcset="https://ryanjennin.gs/image/doodles/portrait_hu_47103eab5f16a6a4.jpg 960w, https://ryanjennin.gs/image/doodles/portrait_hu_eec6ccb99b4223ca.jpg 1000w"
+ sizes="(min-width: 900px) 820px, 100vw"
+ alt="Portrait (Ana Kao version)"
+ width="1000"
+ height="1241"
+ 
+ loading="lazy"
+ decoding="async"&gt;
+ &lt;/picture&gt;
+ &lt;div&gt;Portrait (Ana Kao version)&lt;/div&gt;
+ &lt;/div&gt;
+ 
+
+ &lt;/div&gt;
+
+ &lt;div class="controls is-flex is-justify-content-center"&gt;
+ &lt;div id="prev" class="mx-4"&gt;&lt;span class="icon is-small mr-2 "&gt;
+ &lt;svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"&gt;
+ &lt;use xlink:href="./fonts/solid.svg#backward"&gt;&lt;/use&gt;
+ &lt;/svg&gt;
+&lt;/span&gt;
+&lt;/div&gt;
+ &lt;div id="pause" class="mx-4"&gt;&lt;span class="icon is-small mr-2 "&gt;
+ &lt;svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"&gt;
+ &lt;use xlink:href="./fonts/solid.svg#pause"&gt;&lt;/use&gt;
+ &lt;/svg&gt;
+&lt;/span&gt;
+&lt;/div&gt;
+ &lt;div id="play" class="mx-4 is-hidden"&gt;&lt;span class="icon is-small mr-2 "&gt;
+ &lt;svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"&gt;
+ &lt;use xlink:href="./fonts/solid.svg#play"&gt;&lt;/use&gt;
+ &lt;/svg&gt;
+&lt;/span&gt;
+&lt;/div&gt;
+ &lt;div id="next" class="mx-4"&gt;&lt;span class="icon is-small mr-2 "&gt;
+ &lt;svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"&gt;
+ &lt;use xlink:href="./fonts/solid.svg#forward"&gt;&lt;/use&gt;
+ &lt;/svg&gt;
+&lt;/span&gt;
+&lt;/div&gt;
+ &lt;/div&gt;
+&lt;/div&gt;</description></item><item><title>Engineering Work</title><link>https://ryanjennin.gs/engineering/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/engineering/</guid><description>&lt;p&gt;I work across mobile applications, backend systems, platform engineering and
+software security, with a particular interest in how AI can be integrated
+into software development without losing control over execution, data or
+infrastructure.&lt;/p&gt;
+&lt;h2 id="opportunities"&gt;Opportunities&lt;/h2&gt;
+&lt;p&gt;I&amp;rsquo;m interested in senior and staff engineering roles, contract work and
+consulting, particularly in AI systems, software security and mobile
+application development. My interests include secure AI integration,
+agentic systems, application security, platform engineering and software
+modernization.&lt;/p&gt;</description></item><item><title>Fuzz Testing</title><link>https://ryanjennin.gs/things/tech/fuzz-testing/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/fuzz-testing/</guid><description/></item><item><title>Illusions: Adventures of a Reluctant Messiah</title><link>https://ryanjennin.gs/things/books/illusions/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books/illusions/</guid><description/></item><item><title>Interplanetary File System</title><link>https://ryanjennin.gs/things/tech/interplanetary-fs/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/interplanetary-fs/</guid><description/></item><item><title>Music</title><link>https://ryanjennin.gs/art/music/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/art/music/</guid><description>&lt;p&gt;A selection of my recordings and musical arrangements.&lt;/p&gt;
+&lt;h2 id="soundcloud"&gt;SoundCloud&lt;/h2&gt;
+&lt;iframe
+ width="100%"
+ height="450"
+ scrolling="no"
+ frameborder="no"
+ loading="lazy"
+ referrerpolicy="strict-origin-when-cross-origin"
+ title="SoundCloud playlist"
+ src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/287033462&amp;amp;auto_play=false&amp;amp;hide_related=true&amp;amp;show_comments=true&amp;amp;show_user=false&amp;amp;show_reposts=false"
+&gt;&lt;/iframe&gt;
+
+&lt;h2 id="sheet-music"&gt;Sheet Music&lt;/h2&gt;
+&lt;p&gt;I&amp;rsquo;ve published a few arrangements of nursery rhymes and Christmas carols in minor keys on &lt;a href="https://musescore.com/entrobert?share=copy_link"&gt;MuseScore&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Phoenix Framework and Elixir/Erlang</title><link>https://ryanjennin.gs/things/tech/elixer-erlang/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/elixer-erlang/</guid><description/></item><item><title>Reactive Extensions</title><link>https://ryanjennin.gs/things/tech/reativext/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/reativext/</guid><description/></item><item><title>Skystone / A Dream of Eagles</title><link>https://ryanjennin.gs/things/books/skystone/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/books/skystone/</guid><description/></item><item><title>SRE / DevOps</title><link>https://ryanjennin.gs/things/tech/devops/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/devops/</guid><description/></item><item><title>Summary</title><link>https://ryanjennin.gs/summary/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/summary/</guid><description>&lt;div class="resume p-6" id="summary"&gt;
+ &lt;h1 class="title"&gt;Summary of Ryan Jennings&lt;/h1&gt;
+ &lt;h2 class="subtitle is-size-5 mt-2"&gt;Career History, Expertise and Interests&lt;/h2&gt;
+
+ &lt;div class="interests"&gt;
+ &lt;h2 class="is-size-4 mt-4"&gt;Interests&lt;/h2&gt;
+
+ &lt;p&gt;Ryan has a strong interest in cross-platform mobile development from his experience in PALM, Windows Phone,
+ Blackberry, iOS, Android, Xamarin and React-Native.
+ He has good knowledge of UX principles and is particularity strong at bridging native platform solutions to
+ cross-platform user interfaces.&lt;/p&gt;</description></item><item><title>ThinkPads</title><link>https://ryanjennin.gs/things/tech/thinkpad/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/things/tech/thinkpad/</guid><description/></item><item><title>Writing</title><link>https://ryanjennin.gs/art/writing/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ryanjennin.gs/art/writing/</guid><description>&lt;h2 id="entanglement-of-ages"&gt;Entanglement of Ages&lt;/h2&gt;
+&lt;p&gt;&lt;a href="./posts/entanglement-of-ages-readers-editors-and-creative-roadmap/"&gt;Entanglement of Ages&lt;/a&gt; — four connected novels and an invitation to readers and editors.&lt;/p&gt;
+&lt;h2 id="musings"&gt;Musings&lt;/h2&gt;
+&lt;p&gt;&lt;a href="./musings/"&gt;Musings&lt;/a&gt; — essays, poems, fragments and other reflections.&lt;/p&gt;</description></item></channel></rss>
